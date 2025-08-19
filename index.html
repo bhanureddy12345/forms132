@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bhanureddy forms</title>
+    <link rel="icon" href="blogo.jpeg">
+</head>
+<body>
+    <form action="http://127.0.0.1:5500/response.html" autocomplete="" target="_blank">
+    <marquee behavior="" direction="right"><center><b>REGISTRATION FORM</b></center></marquee>
+    <fieldset>
+        <legend>Personal Information</legend>
+        <table>
+        <tr>
+            <td><label for="">first name</label></td>
+            <td><input type="text" required placeholder="ex:bhanu" name="first name"><br></td>
+        </tr>
+        <tr>
+            <td><label for="">surname</label></td>
+            <td> <input type="text" name="surname"><br></td>
+        </tr>
+        <tr>
+            <td> <label for="">mobile number</label></td>
+            <td> <input type="tel" required placeholder="ex:8328664931" name="mobile number"><br></td>
+        </tr>
+        <tr>
+            <td> <label for="">Email iD</label></td>
+            <td> <input type="email" required placeholder="ex:reddybhanu927@gmail.com" name="Email"><br></td>
+        </tr>
+        <tr>
+            <td> <label for="">password</label></td>
+            <td><input type="password" required placeholder="ex:bhanu@#123" minlength="7" maxlength="16" name="password"><br></td>
+        </tr>
+        <tr>
+            <td>  <label for="">dob</label></td>
+            <td><input type="date" name="dob"><br></td>
+        </tr>
+        <tr>
+            <td><label for="">gender</label></td>
+            <td><input type="radio" name ="gender" value="m">male
+            <input type="radio" name ="gender" value="f">female
+            <input type="radio" name ="gender" value="o">custom</td>
+        </tr>
+        <tr>
+            <td> <label for="">select country</label></td>
+            <td>   <select name="" id="">
+    <option value="ind">india</option>
+    <option value="chu">china</option>
+    <option value="rus">russia</option>
+   </select><br></td>
+        </tr>
+        <tr>
+            <td><label for="">choose file</label></td>
+            <td> <input type="file" name ="pic"><br></td>
+        </tr>
+        <tr>
+            <td> <input type="reset" name =""></td>
+        </tr>
+        <tr>
+            <td> <input type="submit" name =""></td>
+        </tr>
+    </table>
+    </fieldset>
+    <fieldset>
+        <legend>Course Details</legend>
+        <label for="">select course</label><br>
+    <select name="" id="">
+        <option value="">python</option>
+        <option value="">java</option>
+        <option value="">c#</option>
+    </select><br>
+    <label for="">delivery mode</label>
+    <input type="radio" name="delivery mode">online
+    <input type="radio" name="delivery mode">offline <br>
+    <label for=""> comment</label><br>
+    <textarea name="" id="" rows="7" cols="30"></textarea>
+    </fieldset>
+</form>
+<button><a href="BhanuReddy_BE_CSE_2025.pdf" download>Click Here</a></button>
+</body>
+</html>
